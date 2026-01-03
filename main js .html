@@ -1,0 +1,52 @@
+const menu = document.getElementById("menu");
+const output = document.getElementById("output");
+
+function toggleMenu(){
+    menu.style.display = menu.style.display === "block" ? "none" : "block";
+}
+
+function showSection(id){
+    document.querySelectorAll(".section").forEach(sec=>{
+        sec.style.display = "none";
+    });
+    document.getElementById(id).style.display = "block";
+    menu.style.display = "none";
+}
+showSection("home");
+
+/* ===== Chapter 7 ===== */
+function chapter7(){
+    output.innerHTML = `
+        <h3>Chapter 7 – Objects Output</h3>
+        <p>Name: Ali</p>
+        <p>Age: 30</p>
+        <p>City: Mogadishu</p>
+        <p>Job: Student</p>
+        <p>Greeting: Hello Ali</p>
+    `;
+}
+
+/* ===== Chapter 8 ===== */
+function chapter8(){
+    output.innerHTML = `
+        <h3>Chapter 8 – DOM Output</h3>
+        <p style="color:blue">Title changed using DOM</p>
+        <p><b>Text One</b></p>
+        <p style="color:green">Text Two</p>
+        <p><i>Text Three</i></p>
+        <div style="background:yellow;padding:10px">
+            Selected using querySelector
+        </div>
+    `;
+}
+
+/* ===== Chapter 9 ===== */
+function chapter9(){
+    output.innerHTML = `
+        <h3>Chapter 9 – Events Output</h3>
+        <p>Button clicked</p>
+        <p>Key pressed</p>
+        <p>Input focused</p>
+        <p>Selection changed</p>
+    `;
+}
